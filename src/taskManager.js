@@ -1,4 +1,3 @@
-export function validateTitle(title) {
-  if (typeof title !== 'string') return false;
-  return title.trim().length >= 3;
+export function removeTask(tasks, taskId) {
+  return tasks.filter(task => task.id !== taskId);
 }
